@@ -3,7 +3,7 @@
 using namespace std;
 
 // // to find smallest value in the array
-
+ 
 // int main(){
 //     int size = 5;
 //     int arr[size] ;
